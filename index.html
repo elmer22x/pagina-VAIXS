@@ -2,32 +2,65 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <title>VAIXS</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VAIXS - Virtual Solutions</title>
   <link rel="stylesheet" href="./dist/style.css">
 </head>
-<body class="bg-gradient-to-b from-gray-950 via-green-950 to-black flex items-center justify-center min-h-screen p-4">
+<body class="bg-black text-white overflow-x-hidden">
 
+  <!-- Aquí iremos agregando secciones paso a paso -->
 
-   <!-- Luces tech verdes -->
-<div class="luz-verde luz-1"></div>
-<div class="luz-verde luz-2"></div>
-
-  <div class="flex flex-col md:flex-row items-center gap-8">
-    <!-- Contenedor del logo -->
-    <div class="w-48 h-48">
-      <img src="logo.jpeg" alt="VAIXS Logo" class="w-full h-full object-contain shadow-lg rounded-lg">
+<!-- NAVBAR -->
+  <nav class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-8 py-0 bg-black bg-opacity-80 backdrop-blur-sm">
+    
+    <!-- Logo + Nombre -->
+    <div class="flex items-center gap-3">
+      <img src="imagenes/logo.png" alt="VAIXS Logo" class="object-contain" style="width: 80px; height: 100px;">
+      <img src="imagenes/logo2.png" alt="VAIXS Logo" class="object-contain" style="width: 165px; height: 100px;">
+    
     </div>
 
-    <!-- Contenedor de texto -->
-    <div class="flex flex-col text-center md:text-left">
-      <h1 class="text-5xl md:text-6xl font-bold text-white">
-        <span class="text-green-500">V</span>AIXS
-      </h1>
-      <p class="text-lg md:text-xl text-gray-600 mt-2">
-        <span class="text-green-500">VIRTUAL</span> SOLUTIONS
-      </p>
+    <!-- Links de navegación -->
+    <ul class="flex items-center gap-8">
+      <li><a href="#" class="text-white hover:text-green-400 transition-colors">Inicio</a></li>
+      <li><a href="#" class="text-white hover:text-green-400 transition-colors">Servicios</a></li>
+      <li><a href="#" class="text-white hover:text-green-400 transition-colors">Productos</a></li>
+      <li>
+        <a href="#" class="bg-green-500 hover:bg-green-400 text-white font-bold px-5 py-2 rounded-full transition-colors">
+          Contacto
+        </a>
+      </li>
+    </ul>
+
+  </nav>
+   
+  <!-- HERO SECTION -->
+<section class="min-h-screen flex items-center justify-between px-16 bg-gradient-to-r from-black via-black to-green-800">
+  
+  <!-- Texto izquierda -->
+  <div class="w-1/2">
+    <h1 class="text-6xl font-bold leading-tight">
+      Transformamos <br>
+      <span class="text-green-400">Ideas</span> <br>
+      en <span class="text-green-400">Soluciones</span> <br>
+      <span class="text-green-400">Digitales</span>
+    </h1>
+    <p class="text-gray-300 mt-6 text-lg">
+      Convertimos tu visión en software funcional, innovador y alineado a los objetivos de tu negocio.
+    </p>
+    <div class="flex gap-4 mt-8">
+      <a href="#" class="bg-green-500 hover:bg-green-400 text-white font-bold px-8 py-3 rounded-full transition-colors">Nuestros Servicios</a>
+      <a href="#" class="border-2 border-green-500 hover:bg-green-500 text-white font-bold px-8 py-3 rounded-full transition-colors">Ver Productos</a>
     </div>
   </div>
+
+  <!-- Imagen derecha flotando -->
+  <div class="w-1/2 flex justify-center">
+    <img src="imagenes/logof1.png" alt="Hero" class="imagen-flotando" style="width: 550px;">
+  </div>
+
+</section>
+
 
 </body>
 </html>
