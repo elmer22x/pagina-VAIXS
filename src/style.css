@@ -1,0 +1,4 @@
+/* Tailwind base, components y utilities */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
